@@ -1,0 +1,16 @@
+# Dependências para o script de impressão automática
+
+# Para sistemas Linux/macOS com CUPS (impressão)
+pycups>=2.0.1
+
+# Para sistemas Windows (descomente se necessário)
+# pywin32>=227
+
+# Interface gráfica (tkinter já vem com Python)
+# Não precisa instalar tkinter separadamente
+
+# Dependências opcionais para funcionalidades extras
+# Descomente se necessário:
+# pillow>=8.0.0  # Para processamento de imagens
+# qrcode>=7.0    # Para gerar QR codes nos pedidos
+# reportlab>=3.6 # Para gerar PDFs
